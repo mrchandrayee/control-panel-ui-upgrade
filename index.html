@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Interactive glass effect control panel UI built with HTML CSS and JavaScript.">
+<title>Control Panel UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>CONTROL PANEL<br>UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+<section class="panels">
+  <div class="panel-wrap">
+    <h2>BASIC CONTROL PANEL</h2>
+    <article class="control-panel basic-panel" data-panel="basic">
+      <div class="panel-toolbar">
+        <span class="toolbar-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M9 4v4m6 2v4m-6 2v4"/></svg></span>
+        <select class="effect-select" aria-label="Basic effect"><option>Glass</option><option>Frosted</option><option>Crystal</option><option>Soft Blur</option></select>
+      </div>
+      <div class="preview-controls">
+        <div class="preview-swatch basic-swatch" aria-label="Effect preview"></div>
+        <div class="compact-controls">
+          <label class="compact-row"><span>◔</span><input class="mini-range" type="range" min="0" max="360" value="183" data-key="rotation" aria-label="Rotation"><output>183°</output></label>
+          <label class="compact-row"><span>☼</span><input class="mini-range" type="range" min="0" max="100" value="81" data-key="brightness" aria-label="Brightness"><output>81%</output></label>
+        </div>
+      </div>
+      <div class="sliders">
+        <label class="setting-row"><span>Refraction</span><input type="range" min="0" max="100" value="78" data-key="refraction"><output>78</output></label>
+        <label class="setting-row"><span>Depth</span><input type="range" min="0" max="100" value="56" data-key="depth"><output>56</output></label>
+        <label class="setting-row"><span>Dispersion</span><input type="range" min="0" max="100" value="98" data-key="dispersion"><output>98</output></label>
+        <label class="setting-row"><span>Frost</span><input type="range" min="0" max="100" value="60" data-key="frost"><output>60</output></label>
+      </div>
+    </article>
+  </div>
+  <div class="panel-wrap">
+    <h2>PREMIUM CONTROL PANEL</h2>
+    <article class="control-panel premium-panel" data-panel="premium">
+      <div class="panel-toolbar">
+        <span class="toolbar-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M9 4v4m6 2v4m-6 2v4"/></svg></span>
+        <select class="effect-select" aria-label="Premium effect"><option>Glass</option><option>Frosted</option><option>Crystal</option><option>Soft Blur</option></select>
+      </div>
+      <div class="preview-controls">
+        <div class="preview-swatch premium-swatch" aria-label="Effect preview"></div>
+        <div class="compact-controls">
+          <label class="compact-row"><span>◔</span><input class="mini-range" type="range" min="0" max="360" value="223" data-key="rotation" aria-label="Rotation"><output>223°</output></label>
+          <label class="compact-row"><span>☼</span><input class="mini-range" type="range" min="0" max="100" value="100" data-key="brightness" aria-label="Brightness"><output>100%</output></label>
+        </div>
+      </div>
+      <div class="sliders">
+        <label class="setting-row"><span>Refraction</span><input type="range" min="0" max="100" value="78" data-key="refraction"><output>78</output></label>
+        <label class="setting-row"><span>Depth</span><input type="range" min="0" max="100" value="56" data-key="depth"><output>56</output></label>
+        <label class="setting-row"><span>Dispersion</span><input type="range" min="0" max="100" value="98" data-key="dispersion"><output>98</output></label>
+        <label class="setting-row"><span>Frost</span><input type="range" min="0" max="100" value="60" data-key="frost"><output>60</output></label>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="code-preview" aria-label="HTML and CSS source examples">
+  <div class="code-window"><div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div><pre><code>&lt;div class="control-panel premium-panel"&gt;
+  &lt;div class="panel-toolbar"&gt;
+    &lt;span class="toolbar-icon"&gt;☷&lt;/span&gt;
+    &lt;select&gt;
+      &lt;option&gt;Glass&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/div&gt;
+  &lt;div class="preview-controls"&gt;
+    &lt;div class="preview-swatch"&gt;&lt;/div&gt;
+    &lt;input type="range" value="223"&gt;
+    &lt;input type="range" value="100"&gt;
+  &lt;/div&gt;
+  &lt;div class="sliders"&gt;
+    &lt;input type="range" value="78"&gt;
+    &lt;input type="range" value="56"&gt;
+    &lt;input type="range" value="98"&gt;
+    &lt;input type="range" value="60"&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+  <div class="code-window"><div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div><pre><code>.premium-panel {
+  background: linear-gradient(
+    135deg, #f7f8ff, #e9eaff);
+  border: 1px solid #dce1ff;
+  border-radius: 22px;
+  box-shadow:
+    0 16px 28px #7e71d52b,
+    inset 0 1px 3px #fff;
+}
+.premium-panel .setting-row input {
+  accent-color: #7758ef;
+}
+.preview-swatch {
+  border-radius: 17px;
+  background: linear-gradient(
+    135deg, #9e8bff, #e8a4ed);
+}</code></pre></div>
+</section>
+<p class="hint">ADJUST THE CONTROLS TO CUSTOMIZE THE GLASS EFFECT</p>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main><script src="js/app.js"></script>
+</body></html>
